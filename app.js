@@ -21,7 +21,14 @@ function route(){
   if(incoming==="main")return {id:pages.find(p=>!p.hidden)?.id||"home",anchor:"main"};
   return {id:pages.some(p=>p.id===incoming)?incoming:"home"};
 }
-function setTitle(id){document.title=translations[lang]["nav."+id]+" | "+translations[lang].name;}
+function setTitle(id){
+  const homeTitles={
+    ar:"عبد الخالق حماني (Abdelkhalq Hamani) | أستاذ القانون الخاص",
+    fr:"Abdelkhalq Hamani | Professeur de droit privé",
+    en:"Abdelkhalq Hamani | Professor of Private Law"
+  };
+  document.title=id==="home"?homeTitles[lang]:(translations[lang]["nav."+id]+" | "+translations[lang].name);
+}
 function showPage(scroll=true){
   const {id,anchor}=route();
   pages.forEach(p=>p.hidden=p.id!==id);
