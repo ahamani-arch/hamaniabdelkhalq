@@ -287,7 +287,10 @@ const translations = {
     "event.conflict.caption": "مقتطف من البرنامج الرسمي يتضمن المداخلة العلمية.",
     "event.conflict.alt": "برنامج الجلسة الثانية للمؤتمر الدولي بأكادير، ويضم مداخلة عبد الخالق حماني",
     "event.conflict.source": "المصدر: كلية الحقوق بأكادير – جامعة ابن زهر",
-    "hero.legal.image": "مكتبة قانونية مغربية يتوسطها كتاب مفتوح وميزان العدالة"
+    "hero.legal.image": "مكتبة قانونية مغربية يتوسطها كتاب مفتوح وميزان العدالة",
+    "cms.patch.f-5ffe6d9caa2c6b008c": " المسار الأكاديمي",
+    "cms.patch.f-4df0e227cc7396f3f5": "فضاء المعرفة القانونية والبحث العلمي",
+    "cms.patch.f-7e1394a2264ebdb955": "يراد لهذا الموقع أن يكون فضاء أكاديميا منفتحا على قضايا المعرفة القانونية، يجمع بين مقتضيات البحث العلمي الرصين ومتطلبات التكوين الجامعي، ويعزز الصلة بين النظر القانوني وتطبيقاته العملية والقضائية. ومن هذا المنطلق، يسعى إلى تيسير تداول الإنتاج العلمي وإتاحة الموارد البيداغوجية للطلبة والباحثين، وتنمية ملكاتهم في التحليل والنقد والبحث المنهجي، ومواكبة ما يشهده القانون الخاص من تحولات تشريعية وقضائية وفقهية، إسهاما في إثراء النقاش العلمي وترسيخ ثقافة قانونية قائمة على الدقة والموضوعية والأمانة العلمية."
   },
   "fr": {
     "skip": "Aller directement au contenu",
@@ -577,7 +580,10 @@ const translations = {
     "event.conflict.caption": "Extrait du programme officiel mentionnant la communication.",
     "event.conflict.alt": "Programme de la deuxième session du colloque international d’Agadir, mentionnant la communication d’Abdelkhalq Hamani",
     "event.conflict.source": "Source : FSJES Agadir – Université Ibn Zohr",
-    "hero.legal.image": "Bibliothèque juridique marocaine avec un livre ouvert et la balance de la justice"
+    "hero.legal.image": "Bibliothèque juridique marocaine avec un livre ouvert et la balance de la justice",
+    "cms.patch.f-5ffe6d9caa2c6b008c": "Découvrir le parcours académique",
+    "cms.patch.f-4df0e227cc7396f3f5": "Un espace de savoir juridique et de recherche",
+    "cms.patch.f-7e1394a2264ebdb955": "Ce site se veut un espace universitaire ouvert aux enjeux du savoir juridique, où se rencontrent les exigences d’une recherche rigoureuse et celles de la formation universitaire, dans un dialogue constant entre la pensée juridique et ses applications pratiques et juridictionnelles. Il entend favoriser la diffusion des travaux scientifiques et l’accès aux ressources pédagogiques, développer chez les étudiants et les chercheurs les capacités d’analyse, de réflexion critique et de recherche méthodique, et accompagner les évolutions législatives, jurisprudentielles et doctrinales du droit privé, afin de contribuer à enrichir le débat scientifique et à promouvoir une culture juridique fondée sur la rigueur, l’objectivité et l’intégrité scientifique."
   },
   "en": {
     "skip": "Skip to content",
@@ -867,6 +873,9 @@ const translations = {
     "event.conflict.caption": "Extract from the official programme listing the presentation.",
     "event.conflict.alt": "Programme of the second session of the Agadir international conference, listing Abdelkhalq Hamani’s presentation",
     "event.conflict.source": "Source: FSJES Agadir – Ibn Zohr University",
-    "hero.legal.image": "Moroccan law library with an open book and scales of justice"
+    "hero.legal.image": "Moroccan law library with an open book and scales of justice",
+    "cms.patch.f-5ffe6d9caa2c6b008c": "Explore the academic profile",
+    "cms.patch.f-4df0e227cc7396f3f5": "A space for legal knowledge and research",
+    "cms.patch.f-7e1394a2264ebdb955": "This website is conceived as an academic space open to the questions of legal scholarship, bringing together the demands of rigorous research and university education while fostering dialogue between legal thought and its practical and judicial applications. It seeks to facilitate the dissemination of scholarly work and access to teaching resources, develop students’ and researchers’ analytical, critical and methodological skills, and engage with legislative, judicial and doctrinal developments in private law, thereby enriching scholarly debate and advancing a legal culture grounded in precision, objectivity and academic integrity."
   }
 };
