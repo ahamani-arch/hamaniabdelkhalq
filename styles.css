@@ -427,3 +427,9 @@
   #home .intro::before {height:76px;}
   .page:not(#home) .page-banner::before {height:95px;}
 }
+
+/* Align the introduction paragraph while retaining its original text and direction. */
+#home .intro-copy > p {
+  text-align: justify;
+  text-align-last: start;
+}
